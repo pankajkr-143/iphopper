@@ -84,7 +84,8 @@ Make sure to support & subscribe! 🙌
 
 # 📸 Preview
 
-![Preview](https://raw.githubusercontent.com/thakur2309/IP-HOPPRR-/refs/heads/main/Screenshot_2025_0628_081718.jpg)
+![Preview]<img width="632" height="331" alt="image" src="https://github.com/user-attachments/assets/9413688b-6518-4098-a7b4-5de1dba0940a" />
+
 
 ---
 
