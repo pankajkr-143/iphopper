@@ -1,7 +1,7 @@
 #!/bin/bash
 # -------------------------------
 # 🔁 IPHopper - IP Changing Tool
-# Created by Alok Thakur
+# Created by Pankaj K Gupta (Mr Macky)
 # YouTube: Firewall Breaker
 # -------------------------------
 
@@ -13,7 +13,7 @@ echo -e "██║██╔═══╝ ╚════╝██╔══██�
 echo -e "██║██║           ██║  ██║╚██████╔╝██║     ██║     ██║  ██║██║  ██║"
 echo -e "╚═╝╚═╝           ╚═╝  ╚═╝ ╚═════╝ ╚═╝     ╚═╝     ╚═╝  ╚═╝╚═╝  ╚═╝\e[0m"
 echo -e "\e[1;33m               🔁 IPHopper - IP Changing Tool 🔁\e[0m"
-echo -e "\e[1;34m         👨‍💻 Created by Alok Thakur | YouTube: Firewall Breaker\e[0m"
+echo -e "\e[1;34m         👨‍💻 Created by Pankaj K Gupta (Mr Macky) | YouTube: @mackystech"
 echo ""
 
 # Kill old services and cleanup

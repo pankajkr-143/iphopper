@@ -1,6 +1,6 @@
 #!/bin/bash
 # 🔧 IPHopper Setup Script
-# Created by Alok Thakur
+# Created by Pankaj K Gupta (Mr Macky)
 
 echo -e "\e[1;33m[+] Updating & Upgrading Termux Packages...\e[0m"
 apt update -y && apt upgrade -y

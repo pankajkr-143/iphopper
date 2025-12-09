@@ -1,148 +1,205 @@
-# 🔁 IPHopper
+# 🔁 **IPHopper – Advanced Tor IP Rotation Tool**
 
-**IPHopper** is an advanced IP rotation tool designed for ethical hackers, privacy enthusiasts, and cybersecurity learners.  
-It works by launching multiple Tor nodes in parallel and routing traffic through a centralized Privoxy proxy server — enabling users to automatically change their public IP address at customizable intervals.
+**IPHopper** एक powerful IP rotation automation tool है, जो ethical hackers, cybersecurity learners और privacy researchers के लिए बनाया गया है।
+यह tool **multiple Tor nodes**, **Privoxy proxy server**, और **auto IP rotation** का इस्तेमाल करता है ताकि आप हर X seconds में नया IP प्राप्त कर सकें।
 
-Whether you're conducting anonymous security research or learning how anonymization networks like Tor work, IPHopper provides a lightweight and powerful CLI-based solution — especially built for **Termux** and **Linux-based systems**.
-
----
-
-## 🎯 Purpose of IPHopper
-
-When working in the cybersecurity field or doing web reconnaissance, constantly changing your IP address can help avoid detection, rate-limiting, and geo-restrictions.  
-Most users rely on VPNs, but VPNs are centralized services and not always transparent. Tor, on the other hand, offers a decentralized and free solution for anonymity.
-
-**IPHopper** combines:
-- Multiple Tor instances (multi-node parallelization)
-- A central Privoxy proxy server
-- IP rotation automation via control ports
-
-All packaged in a simple tool with beginner-friendly configuration and advanced functionality under the hood.
+यह खासतौर पर **Termux** और **Linux OS** (Kali, Ubuntu, Parrot OS आदि) के लिए optimized है।
 
 ---
 
-## 🚀 Features
+## 🎯 **Purpose of IPHopper**
 
-- 🔁 **Auto IP Rotation** using the Tor Network
-- 🧠 **Multiple Tor Nodes**: Five nodes running simultaneously
-- 🔒 **Privacy-focused**: All traffic routed through a secure proxy
-- 🧱 **No Root Required**: Fully works on non-rooted Termux devices
-- 📟 **Custom Rotation Timer**: Set your own rotation interval in seconds
-- 🧰 **Self-contained Configuration**: Cleans and reinitializes on every run
-- 💻 **Termux + Linux Compatible**
-- 👨‍💻 **Developed by Ethical Hackers** for Educational Use
+* IP blocking और rate-limiting से बचना
+* Recon/testing के दौरान पहचान छुपाना
+* Anonymity सीखना और Tor internals समझना
+* Decentralized Tor network के साथ काम करना (VPN alternative)
 
 ---
 
-## 📺 YouTube Channel
+## 🚀 **Features**
 
-This tool is developed and maintained by **Alok Thakur**, the creator of the YouTube channel:
-
-> 🔥 [Firewall Breaker](https://www.youtube.com/@FirewallBreaker09)
-
-On this channel, you'll find beginner-friendly tutorials, practical hacking labs, and deep explanations of tools like this one — all tailored for Indian learners and mobile users.
-
-Make sure to **Subscribe** and **Support** the creator if this tool helps you! 🙌
-
----
-
-## ⚙️ How IPHopper Works
-
-1. **Five separate Tor nodes** are launched with their own config files and data directories.
-2. A **Privoxy proxy** is set up and configured to forward all traffic across the 5 Tor nodes.
-3. A control loop sends **SIGNAL NEWNYM** to all control ports every X seconds (your interval).
-4. Your current **public IP** is fetched and displayed from `https://api64.ipify.org`.
-5. Your **IP changes automatically**, as if you're hopping across networks — hence the name *IPHopper*.
+* 🔁 **Automatic IP Rotation** via Tor
+* 🔥 **5 Parallel Tor Nodes** running simultaneously
+* 🧱 **Privoxy Central Proxy** → route all traffic
+* 🎯 **Custom Rotation Timer** (minimum 5 seconds)
+* 📡 **API-based IP detection** (IPv4/IPv6 supported)
+* 💻 **Works on Linux & Termux both**
+* 🔒 **No root required in Termux**
+* 🧹 **Auto-cleaning configs** at each run
+* 🔧 Beginner-friendly + powerful config internally
 
 ---
 
-## 💡 Use Cases
+## 📺 **Official YouTube Channel**
 
-- 🔍 Safe and anonymous reconnaissance
-- 🌐 Bypassing soft IP rate-limits during testing
-- 🛡️ Practicing anonymity techniques
-- 📚 Cybersecurity learning labs
-- 🔬 Testing how websites respond to changing IPs
+Tool developed and maintained by **Alok Thakur**
+🔥 **Firewall Breaker** YouTube channel — Ethical hacking and Tor anonymity tutorials.
 
----
+[https://www.youtube.com/@mackystech](https://www.youtube.com/@mackystech)
 
-## 📄 Disclaimer
-
-> ⚠️ **This tool is created strictly for educational and ethical purposes.**
->
-> - You **must not** use this tool for illegal activity, unauthorized scanning, or attacking any network you do not own or have permission to test.
-> - This tool does **not guarantee full anonymity**, as DNS leaks, misconfigurations, or user mistakes can expose identity.
-> - Always test in **safe and legal environments** (e.g., virtual labs, local servers).
-> - The developer, **Alok Thakur**, is **not responsible** for any misuse, damage, or legal consequences arising from the use of this tool.
->
-> You are solely responsible for your actions.
+Make sure to support & subscribe! 🙌
 
 ---
 
-## 🛠️ Project Status
+# ⚙️ **How IPHopper Works**
 
-> ✅ **Stable**  
-> 📌 Last updated: June 2025  
-> 📥 Actively maintained — suggestions welcome via GitHub Issues!
+1. Script **creates 5 Tor nodes**, each with separate data directories.
+2. Then it **starts Privoxy** and configures it to forward traffic to all Tor nodes.
+3. The script sends **SIGNAL NEWNYM** every X seconds → requesting new Tor exit IP.
+4. Public IP is fetched from `https://api64.ipify.org`
+5. IP auto-rotates across Tor network.
+
+---
+
+# 💡 Use Cases
+
+| Use Case        | Purpose                       |
+| --------------- | ----------------------------- |
+| Recon           | Avoid soft rate limiting      |
+| OSINT           | Reduce footprint              |
+| Pentesting labs | Practice anonymity            |
+| Learning Tor    | Understand multi-node routing |
+| Automation      | IP hopping scripts            |
 
 ---
 
-## 🧑‍💻 Author Info
+# 📄 **Disclaimer**
 
-- 👨‍💻 **Alok Thakur**
-- 🔗 [GitHub: @Thakur](https://github.com/thakur2309)
-- 📺 [YouTube: Firewall Breaker](https://www.youtube.com/@FirewallBreaker09)
-- 🌐 Based in India, building open hacking labs for everyone.
+> ⚠️ This tool is for **educational & ethical** purposes only.
+> ❌ Illegal use (attacks, fraud, bypassing paid services) is prohibited.
+> ✔ Use only on systems you own or have permission for.
+> ⚠ Developer is **NOT responsible** for misuse.
+> ⚠ Tor does not guarantee 100% anonymity.
 
 ---
-![Instagram Image ](https://raw.githubusercontent.com/thakur2309/IP-HOPPRR-/refs/heads/main/Screenshot_2025_0628_081718.jpg)
 
-<h3 align="center"> Preview!</h3>
+# 🧑‍💻 **Author**
 
-### Termux Full Install and Setup 
+* 👨‍💻 Alok Thakur
+* 🔗 GitHub: [https://github.com/pankajkr-143](https://github.com/pankajkr-143)
+* 📺 YouTube: [https://youtube.com/@mackystech](https://youtube.com/@mackystech)
+* 🌍 India
+
+---
+
+# 📸 Preview
+
+![Preview](https://raw.githubusercontent.com/thakur2309/IP-HOPPRR-/refs/heads/main/Screenshot_2025_0628_081718.jpg)
+
+---
+
+# 📦 **Termux Installation (Full Auto Setup)**
+
+### One-line install:
+
 ```
-apt update && apt upgrade && apt install tur-repo && apt install git tor privoxy netcat-openbsd curl && git clone https://github.com/thakur2309/IP-HOPPRR-.git && cd IP-HOPPRR- && bash setup.sh && bash iphopper.sh
+apt update && apt upgrade -y && apt install tur-repo -y && apt install git tor privoxy netcat-openbsd curl -y && git clone https://github.com/thakur2309/IP-HOPPRR-.git && cd IP-HOPPRR- && bash setup.sh && bash iphopper.sh
 ```
 
-### [TERMUX] Packege Install Comments
+### Step-by-step:
 
 ```
 apt update && apt upgrade -y
-```
-```
 apt install tur-repo -y
-```
-```
 apt install git tor privoxy netcat-openbsd curl -y
+git clone https://github.com/thakur2309/IP-HOPPRR-.git
+cd IP-HOPPRR-
+bash setup.sh
+bash iphopper.sh
 ```
+
+---
+
+# 🐧 **Linux Installation (Kali, Ubuntu, Parrot OS, Arch)**
+
+### 1️⃣ Update System
+
+```
+sudo apt update && sudo apt upgrade -y
+```
+
+### 2️⃣ Install Required Packages
+
+```
+sudo apt install git tor privoxy curl netcat -y
+```
+
+### 3️⃣ Clone Repository
+
 ```
 git clone https://github.com/thakur2309/IP-HOPPRR-.git
-```
-```
 cd IP-HOPPRR-
 ```
+
+### 4️⃣ Setup Script
+
 ```
-bash setup.sh
+sudo bash setup.sh
 ```
-### Start tool command
+
+### 5️⃣ Run the Tool
+
+```
+sudo bash iphopper.sh
+```
+
+---
+
+# 🧪 **Linux Privoxy + Tor Verify Commands**
+
+Check Tor:
+
+```
+ss -tulpn | grep 9050
+```
+
+Check Privoxy:
+
+```
+ss -tulpn | grep 8118
+```
+
+Test proxy:
+
+```
+curl --proxy http://127.0.0.1:8118 https://check.torproject.org/
+```
+
+If output says *“Congratulations. This browser is configured to use Tor.”*
+→ Tool is working correctly.
+
+---
+
+# 🌐 **Browser Setup (Chrome / Firefox)**
+
+### Use **HTTP Proxy**:
+
+```
+127.0.0.1
+Port: 8118
+```
+
+✔ Also use for HTTPS
+❌ Leave SOCKS empty
+
+---
+
+# 🛠 **Start Tool Anytime**
+
 ```
 bash iphopper.sh
 ```
 
+---
 
-## 📌 Contact Me  
+# 📌 Contact Me
 
-<a href="https://youtube.com/@firewallbreaker09">
-  <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
-</a>  
-<br>  
-
-<a href="https://github.com/thakur2309?tab=repositories">
-  <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-</a>  
-<br>  
-
-<a href="https://whatsapp.com/channel/0029VbAiqVMKLaHjg5J1Nm2F">
-  <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp Channel">
+<a href="https://youtube.com/@mackystech">
+  <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white">
 </a>
 
+<a href="https://github.com/pankajkr-143?tab=repositories">
+  <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+# iphopper
