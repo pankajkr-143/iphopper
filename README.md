@@ -102,8 +102,8 @@ apt update && apt upgrade -y && apt install tur-repo -y && apt install git tor p
 apt update && apt upgrade -y
 apt install tur-repo -y
 apt install git tor privoxy netcat-openbsd curl -y
-git clone https://github.com/thakur2309/IP-HOPPRR-.git
-cd IP-HOPPRR-
+git clone https://github.com/pankajkr-143/iphopper.git
+cd iphopper
 bash setup.sh
 bash iphopper.sh
 ```
@@ -127,8 +127,8 @@ sudo apt install git tor privoxy curl netcat -y
 ### 3️⃣ Clone Repository
 
 ```
-git clone https://github.com/thakur2309/IP-HOPPRR-.git
-cd IP-HOPPRR-
+git clone https://github.com/pankajkr-143/iphopper.git
+cd iphopper
 ```
 
 ### 4️⃣ Setup Script
